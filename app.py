@@ -4,13 +4,13 @@ import pandas as pd
 import numpy as np
 
 #Display the title
-st.title("BMI Calculator App")
+st.markdown("<h1 style='text-align: center;'>AMOS BMI Calculator App</h1>", unsafe_allow_html=True)
 
 #Load and display the image
 import os
 image_path = os.path.join(os.path.dirname(__file__), 'BMI_Image.jpg')
 image = Image.open(image_path)
-st.image(image, caption='BMI Calculation', width='stretch')
+st.image(image, caption='AMOS BMI Calculation', width='stretch')
 
 #Input fields for weight and height
 name = st.text_input("Enter your name:")
